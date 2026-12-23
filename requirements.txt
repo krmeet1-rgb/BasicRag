@@ -1,0 +1,25 @@
+
+python-dotenvcle
+
+# framework  / techonlogy for ai agent
+langchain
+langchain-core
+langchain-community
+
+#LLM Provider
+
+langchain-groq
+langchain-text-splitters
+
+#Vector Database Provider
+faiss-cpu
+#notebook
+jupyter 
+ipykernel
+
+#web app
+streamlit
+
+
+
+
